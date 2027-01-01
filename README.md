@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Companion-pair:** **zakarqing** — zakarqing holds the covenant across time from where it stands; sankofame travels back along time to retrieve what was dropped — the holding-pole and the fetching-pole of faithful memory.
 - **Stands with:** **teshuvance** — teshuvance turns the whole self back toward God; sankofame is the errand run on that turned road — teshuvance is the turning, sankofame the fetching.
 - **Refuses to be confused with:** **silame** — silame warns "listen to the weather, do not loot it"; sankofame fetches only what was yours and was lost, never what was another's and is coveted.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
